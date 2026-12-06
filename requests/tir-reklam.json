@@ -1,0 +1,12 @@
+{
+  "id": "tir-reklam",
+  "items": [
+    {"name": "kuyruk", "source": "pixabay_video", "q": "truck queue", "n": 3},
+    {"name": "trafik", "source": "pixabay_video", "q": "trucks traffic jam", "n": 2},
+    {"name": "gece", "source": "pixabay_video", "q": "truck night highway", "n": 3},
+    {"name": "kabin", "source": "pixabay_video", "q": "truck driver cabin", "n": 3},
+    {"name": "ayna", "source": "pixabay_video", "q": "truck side mirror", "n": 2},
+    {"name": "yorgun", "source": "pixabay_video", "q": "tired driver yawning car", "n": 2},
+    {"name": "sinir", "source": "pixabay_video", "q": "border crossing trucks", "n": 2}
+  ]
+}
